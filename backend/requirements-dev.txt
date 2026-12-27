@@ -1,0 +1,17 @@
+# Development Dependencies
+-r requirements.txt
+
+# Code Quality
+ruff==0.5.7
+black==24.8.0
+mypy==1.11.2
+pre-commit==3.8.0
+
+# Testing Extras
+pytest-cov==5.0.0
+pytest-mock==3.14.0
+httpx==0.28.1
+
+# Documentation
+mkdocs==1.6.0
+mkdocs-material==9.5.27

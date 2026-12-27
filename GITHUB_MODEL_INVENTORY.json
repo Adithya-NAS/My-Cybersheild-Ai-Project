@@ -1,0 +1,1234 @@
+[
+  {
+    "path": "models/domain_lookup.pkl",
+    "bytes": 5711650,
+    "sha256": "a7bc36b843a3fd51e7c45d41e33e7779efdb0ed2ac79060988f30c9935929602",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/model_metadata.json",
+    "bytes": 3232,
+    "sha256": "264f6523788e5cc91c0d1fd9a180bde3242d4920f645436333c3702a157f91ed",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/text_classifier.pkl",
+    "bytes": 27735,
+    "sha256": "abf1ce1c8eff6632b8cd7c25634830633cb7483f88f0c7e29221adcafb674db5",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/text_label_map.pkl",
+    "bytes": 56,
+    "sha256": "f5eeaffbeef5dee575deab47d364bd1e8f39acabdad51d4c4e9a9a8d5efe3a22",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/text_vectorizer.pkl",
+    "bytes": 33390,
+    "sha256": "569851e4847239a0c1e16955ecaea6cdf303d3e98d063518a897da51a3a760a1",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/url_classifier.pkl",
+    "bytes": 1785507,
+    "sha256": "38dc7fbce4ae182073675025084442a17102fac3bb7081fb3b5dda8829c4e60f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/url_feature_names.pkl",
+    "bytes": 492,
+    "sha256": "d7084a8d26f16cf83127077b188a1de87a10d85f249132faf87346aa733375a4",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_balanced_v2_20261225_154458/best_image_model.pt",
+    "bytes": 17026685,
+    "sha256": "3df9278c7506cb487bb4fcb5d3bc3fdeaebe8a4e1e17e0c4cddd48107939eba7",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_balanced_v2_20261225_154458/image_model_metadata.json",
+    "bytes": 2793,
+    "sha256": "2b9a1763bd83ee781d049077b8397b57f305d957636d1912b435fa925c9f34ee",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_balanced_v2_20261225_154458/image_model_torchscript.pt",
+    "bytes": 17456291,
+    "sha256": "a8bac49b54522c316be93b4787cbde35541d42afe775cd33b0b0d409d302e6e9",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_combined_final/artifacts/char_vectorizer.joblib",
+    "bytes": 269030,
+    "sha256": "888956ace054346cc75bde9f81c93380dc3c87148d88d2c414f9c416da64150b",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_combined_final/artifacts/frozen_backbone.pt",
+    "bytes": 16325843,
+    "sha256": "633719216744f8fb376d6c8b4e68efa86f53474274304e98b90fdeb27047ccb1",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_combined_final/artifacts/fusion_classifier.joblib",
+    "bytes": 388620,
+    "sha256": "29f5d2d9a1c5e0da9611af2d4f7d360e6694c6f76092474b6775406e21738ed3",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_combined_final/artifacts/integration_metadata.json",
+    "bytes": 3112,
+    "sha256": "cb02b9a84d8961ae51ce91212ed16b4c1693040953065ed8f8cba128b97a7bab",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_combined_final/artifacts/word_vectorizer.joblib",
+    "bytes": 212027,
+    "sha256": "b06b1648dff338b64c92de3badac57256e1d1c36133a51002facadb5cd43b56e",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_final_20261225_145910/best_image_model.pt",
+    "bytes": 17026685,
+    "sha256": "9eadba107c8a6a10bd06d7c433aa1f84c636a7e0ccf6b3112e0bbf291904185e",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_final_20261225_145910/image_model_cpu.pt",
+    "bytes": 17022015,
+    "sha256": "a6e76f0e65ae90ba867a17b7e3ffa9dc5bc326d10a35315d6b8a56354c714920",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_final_20261225_145910/image_model_metadata.json",
+    "bytes": 1567,
+    "sha256": "f006c3e70c176844e7fe0a943664d67040b09d089ad1353643b4012bf58187ca",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_final_20261225_145910/image_model_torchscript.pt",
+    "bytes": 17448455,
+    "sha256": "da75f71c65781fa09f39cc5598821c63ed2894aa1ec9c7c56c0e517220944d90",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_local_20261222_014907/best_image_model.pt",
+    "bytes": 17022333,
+    "sha256": "9e2dcd50af8064ecc84f1e277e064969b43c9d09bfdfee4ea0eb4965915e7611",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_local_20261222_014907/image_model_cpu.pt",
+    "bytes": 17022015,
+    "sha256": "3c272301b52edb53235500465db8b01734823765cf378698d8b056e0d1897bb5",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_local_20261222_014907/image_model_metadata.json",
+    "bytes": 1742,
+    "sha256": "981a7b896e2a9f81617183ab98c37230b0bc5993f698061a7b4d65e2d172467f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/image_local_20261222_014907/image_model_torchscript.pt",
+    "bytes": 17356615,
+    "sha256": "adfa61c5f0d9cdfe8500508aedabb6033ad8ecd459f360833c12949c2da56bab",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase3/qr/label_map.pkl",
+    "bytes": 54,
+    "sha256": "72f704305db4e4166eb92c8fa3fe567449bcbddbb6c9d3c5ed5bff9ab88ace32",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase3/qr/struct_feature_names.pkl",
+    "bytes": 449,
+    "sha256": "d64b258d775ec684864bd6b5b0bbf633d92b141f7059be55dbc14a0601dbfe69",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase3/qr/tfidf_vectorizer.pkl",
+    "bytes": 164481,
+    "sha256": "f87646d35bb73a7c7898d5f6fa5c48e6e29622d832d729e50d13d3fcd05c4f71",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase3/qr/training_metadata.json",
+    "bytes": 1903,
+    "sha256": "6678f609c15d23624e21871c095ca82e16057cb88035142f0026380480e797f9",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase4/text/text_classifier.pkl",
+    "bytes": 320631,
+    "sha256": "17a4c380fdabf9db385a6dbbc053faa798944700bb77dff8ed6e53e9c21cb6a9",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase4/text/text_vectorizer.pkl",
+    "bytes": 378008,
+    "sha256": "039369bf280c7c0d141a5a23ebf093e56fee4f27cda4426458f359ddbe0ac0ad",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase4/url/url_classifier.pkl",
+    "bytes": 892050,
+    "sha256": "214307819cfb5290c97f4ac503a2d658cf496ad68caf9bc35b6675f14e6a6fee",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c/text/baseline_logistic_regression.pkl",
+    "bytes": 320770,
+    "sha256": "3a854ebb99821e117915ca0690ce912761ca07361916a716d04c8644c4346eff",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c/text/label_map.pkl",
+    "bytes": 56,
+    "sha256": "f5eeaffbeef5dee575deab47d364bd1e8f39acabdad51d4c4e9a9a8d5efe3a22",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c/text/text_classifier.pkl",
+    "bytes": 321282,
+    "sha256": "63bb3122c15c037f0dee5c86e7b7f5f4ea2082f16866886088c370e6f2f3376d",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c/text/text_vectorizer.pkl",
+    "bytes": 378009,
+    "sha256": "e605d300165722628b7c07a2f3c6a24d6f618a86a991550a19e7ee3f81be302c",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c1/text/baseline_logistic_regression.pkl",
+    "bytes": 320770,
+    "sha256": "3a854ebb99821e117915ca0690ce912761ca07361916a716d04c8644c4346eff",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c1/text/label_map.pkl",
+    "bytes": 56,
+    "sha256": "f5eeaffbeef5dee575deab47d364bd1e8f39acabdad51d4c4e9a9a8d5efe3a22",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c1/text/text_classifier.pkl",
+    "bytes": 321282,
+    "sha256": "63bb3122c15c037f0dee5c86e7b7f5f4ea2082f16866886088c370e6f2f3376d",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5c1/text/text_vectorizer.pkl",
+    "bytes": 378009,
+    "sha256": "6195b68923e7eed2ca7dbe9b9210fedfdc13b1156f0bf3238acad1cb1a6dc9f3",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5d_phiusiil/linearsvc_calibrated.pkl",
+    "bytes": 4685,
+    "sha256": "81c64584f2cc324565c32f2d766c2aa633d03ff7d817d64b5bf7c5d46c3771a8",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5d_phiusiil/logistic_regression.pkl",
+    "bytes": 1969,
+    "sha256": "6d4d7d72a1b68ba3aad581fac58622d06b6395ff9b18ada9697b2882e1e03769",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5d_phiusiil/random_forest.pkl",
+    "bytes": 50071049,
+    "sha256": "51814ae2d17cb0dafa27a6b534012cdb668a2c0f9d40a5b44c80db80bd268849",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase5d_phiusiil/training_metadata.json",
+    "bytes": 1375,
+    "sha256": "63be143b5c652ee8f19a8dc8b711f5fbc9b655a0a35ca3fbd21f68a080eb3ade",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7/label_map.pkl",
+    "bytes": 56,
+    "sha256": "f5eeaffbeef5dee575deab47d364bd1e8f39acabdad51d4c4e9a9a8d5efe3a22",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7/text_classifier.pkl",
+    "bytes": 160919,
+    "sha256": "20c09427568109b9a0363fac9ed702b76a658e33a3ea305b2d767458e16ebd47",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7/text_vectorizer.pkl",
+    "bytes": 186565,
+    "sha256": "ebeb62dbae6c56f6f2a7d74964be6382ef806867443e716c6d58b57f76d22bec",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7/training_metadata.json",
+    "bytes": 10379,
+    "sha256": "7fb4e4f781240d8ad5b3ee72141e12d83e18e7b99652a5b325aeb4432d80ad7e",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7/url_classifier.pkl",
+    "bytes": 975,
+    "sha256": "0775825dc3a15f083f31bead0a439a8e919d8f2ed257b8bab590e3d6cef0ef17",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7/url_feature_names.pkl",
+    "bytes": 218,
+    "sha256": "84ecd46b70210530b674e5fe234ced625bb6c9f7d33acc3f4847f3215d197663",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/label_map.pkl",
+    "bytes": 56,
+    "sha256": "f5eeaffbeef5dee575deab47d364bd1e8f39acabdad51d4c4e9a9a8d5efe3a22",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/text_classifier.pkl",
+    "bytes": 160919,
+    "sha256": "f20bfea4ca5c2c3a3b545640d2e2101d26c7c0c0f194803fd6b3be649861f1e7",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/text_vectorizer.pkl",
+    "bytes": 186565,
+    "sha256": "85688980393e1682fab1bfe0bb00729e1afaf5ec5a99d4c030e114c809ea3725",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/training_metadata.json",
+    "bytes": 8243,
+    "sha256": "f173533683d0787a107f360b6abd8e848a4274362dc7c0fe5bd1ea6f38367406",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/url/training_metadata.json",
+    "bytes": 9348,
+    "sha256": "ab8012bcbcc3b8d4ba4638149b3bf2d1d06c77db62129c402341bb8dcf3af11a",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/url/url_classifier.pkl",
+    "bytes": 975,
+    "sha256": "ba79b97f0facb970e397ea5aea5f055751647e5ab8f382c966ab38be96340560",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_1/url/url_feature_names.pkl",
+    "bytes": 218,
+    "sha256": "ed3f1b731241fc4074314c762a8716b2ebed1a25235936ecb074b0f4b977c6de",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_10/url/char_vectorizer.pkl",
+    "bytes": 88123,
+    "sha256": "c938b978e4a892af7311b7ab21db4a13768a37bef9eea103855fd34110197bb5",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_10/url/domain_vectorizer.pkl",
+    "bytes": 29850,
+    "sha256": "d16b7b54a23f9a09ef51d185683e72e9c634bb30b3428fbf5421fac3f65abdd3",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_10/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_10/url/training_metadata.json",
+    "bytes": 974,
+    "sha256": "334f5956177f9053836d730885f0b924a1cf93d1700c69af8236a98275d42d9c",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_10/url/url_classifier.pkl",
+    "bytes": 505543,
+    "sha256": "5f4279c394b684c619ec8428e4856f2d7115711afd1e7bc633a8bc4d66251635",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_10/url/url_feature_names.pkl",
+    "bytes": 70979,
+    "sha256": "e9814271c7792dadbc3a6a52821b1bf572e02dff4390ec0cb1794797dc671981",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_11/url/char_vectorizer.pkl",
+    "bytes": 88124,
+    "sha256": "ea5797ae08ab5632f4d6ffa0606f93264a1cb36b0258524f182715f6e835e9d0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_11/url/domain_vectorizer.pkl",
+    "bytes": 148172,
+    "sha256": "e703da7cec1d1c180f68eedc8e80b2457075e9d57e0f8c431ad31ec7ed04b6e4",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_11/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "4ab5fe0880ca3a2bb633e90058c66b5ec6678e4f47bccdf1027da87210aec25f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_11/url/training_metadata.json",
+    "bytes": 1033,
+    "sha256": "abd4152653f2e3ec508f52a4cbd57c2fbe44116853d99e8e9d36589094928197",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_11/url/url_classifier.pkl",
+    "bytes": 506452,
+    "sha256": "36ef64e2d18b828c910d48318f43ff6f79cd6609d666ee9d6138367c217f90ac",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_11/url/url_feature_names.pkl",
+    "bytes": 149302,
+    "sha256": "f2faf2577a9149f3aad1883c43144e7f8da635fcc0834e2e607c84bf45fcb5ba",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_12/url/char_vectorizer.pkl",
+    "bytes": 88184,
+    "sha256": "18bb35922e2da354fec72b52b715f7b91bf1adb87f4d7279229072a2c49d6972",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_12/url/domain_vectorizer.pkl",
+    "bytes": 148149,
+    "sha256": "645c611ddcfd6e7ca8eaccf3272e691a7bd473f86d82d7bef3058f18620d0fe8",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_12/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "4ab5fe0880ca3a2bb633e90058c66b5ec6678e4f47bccdf1027da87210aec25f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_12/url/training_metadata.json",
+    "bytes": 1210,
+    "sha256": "5892d4fea463e7e8a46b52b3faabfb77dde11c57e16943b25f85c7e98a4a13d2",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_12/url/url_classifier.pkl",
+    "bytes": 506112,
+    "sha256": "d68887e904cb16bf046053d517e8411655059494213219e5069da172fae7b40e",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_12/url/url_feature_names.pkl",
+    "bytes": 149339,
+    "sha256": "9c1975ff41d2b359f4e3adb05925682648e78a5687965ec048db304ccc449af0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_13/url/char_vectorizer.pkl",
+    "bytes": 88184,
+    "sha256": "18bb35922e2da354fec72b52b715f7b91bf1adb87f4d7279229072a2c49d6972",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_13/url/domain_vectorizer.pkl",
+    "bytes": 148149,
+    "sha256": "645c611ddcfd6e7ca8eaccf3272e691a7bd473f86d82d7bef3058f18620d0fe8",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_13/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "4ab5fe0880ca3a2bb633e90058c66b5ec6678e4f47bccdf1027da87210aec25f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_13/url/training_metadata.json",
+    "bytes": 1215,
+    "sha256": "64c7e5f44f9aa6d1b7bce5a55414f6cb1e06a1775f7f93640c0aee5690227dc2",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_13/url/url_classifier.pkl",
+    "bytes": 504276,
+    "sha256": "0db7065283741b16040ff5d01fd77f184906a53b30e5ef5b79c8700936c6b47f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_13/url/url_feature_names.pkl",
+    "bytes": 149339,
+    "sha256": "9c1975ff41d2b359f4e3adb05925682648e78a5687965ec048db304ccc449af0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_14/url/char_vectorizer.pkl",
+    "bytes": 88126,
+    "sha256": "ea10abdaa3b377d8c57e6635d71384c48340a0e881de62d3ce7c54fa08c37645",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_14/url/domain_vectorizer.pkl",
+    "bytes": 148172,
+    "sha256": "1cf0f8744da7932214296e1185b02306adb3461d92cf4d598bd8633c75e1f22f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_14/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "4ab5fe0880ca3a2bb633e90058c66b5ec6678e4f47bccdf1027da87210aec25f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_14/url/training_metadata.json",
+    "bytes": 1100,
+    "sha256": "b159aea7549f80d518631338a4779a84e465e6953dae7ff8a8c21a54665b8f78",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_14/url/url_classifier.pkl",
+    "bytes": 505160,
+    "sha256": "88d1acffa066b9bbfca50cfbed16beb86468354b2f3dea33fd29c44b6748566e",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_14/url/url_feature_names.pkl",
+    "bytes": 149304,
+    "sha256": "c9f11493bda09cde92a1c4affc0682f63319505f779e561b344cca5027cf47e6",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_20261225_002935/char_vectorizer.pkl",
+    "bytes": 907084,
+    "sha256": "a0b2afd20445e67289bd0feb26caca18e0101ea47be05d702d59e32a121ebefc",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_20261225_002935/label_map.pkl",
+    "bytes": 56,
+    "sha256": "bfbc9db17e5252b315650ee13e2a124a60d0700c3f9e6dac8f301cf3bb05feca",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_20261225_002935/word_vectorizer.pkl",
+    "bytes": 687378,
+    "sha256": "96ac091148605a00ca97373ecec1538496315f5af34896510dc06c2815017b24",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/calibrated_linearsvc.pkl",
+    "bytes": 1601541,
+    "sha256": "c93994d5868b50ac305b10fead9b343fb6b594487e60cb413b0584712a8ec283",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/char_vectorizer.pkl",
+    "bytes": 907084,
+    "sha256": "b52b94e67601f3784fc745f04584cd28dc2dd2e1b2a42f831ee7c0798343f726",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/label_map.pkl",
+    "bytes": 56,
+    "sha256": "bfbc9db17e5252b315650ee13e2a124a60d0700c3f9e6dac8f301cf3bb05feca",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/logreg_balanced.pkl",
+    "bytes": 800903,
+    "sha256": "2dc5702d0f0dddbe06efde79daaa07df3875a9299a3a0578924c81ecd071edd0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/logreg_unweighted.pkl",
+    "bytes": 800903,
+    "sha256": "a950855b8bca3b42e1aae81141a336dc2ca7a4427c4088cdc95fb2ba837e847b",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/text_classifier.pkl",
+    "bytes": 800903,
+    "sha256": "a950855b8bca3b42e1aae81141a336dc2ca7a4427c4088cdc95fb2ba837e847b",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/training_metadata.json",
+    "bytes": 1862,
+    "sha256": "811b5b8476e79b158a92837d1f3d4b100e8ae052e7b55418a2353b2b4398ac9a",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_15_resumed_20261225_085958/word_vectorizer.pkl",
+    "bytes": 687378,
+    "sha256": "cd1312375208c51bc924208e9956f9433462587728a7e05fc297584c65eab1d9",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_16_20261225_110059/training_metadata.json",
+    "bytes": 4483,
+    "sha256": "0e5440a32639d593b3b6f54fdf1a5a739ac95371798e4e5eade05b9bbbe523e1",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/label_map.pkl",
+    "bytes": 56,
+    "sha256": "f5eeaffbeef5dee575deab47d364bd1e8f39acabdad51d4c4e9a9a8d5efe3a22",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/text_classifier.pkl",
+    "bytes": 160919,
+    "sha256": "f20bfea4ca5c2c3a3b545640d2e2101d26c7c0c0f194803fd6b3be649861f1e7",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/text_vectorizer.pkl",
+    "bytes": 186565,
+    "sha256": "0ef712ebd9d669feab1b6ec9ad1a43137c93237fa29d6f846227df6d9385887f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/training_metadata.json",
+    "bytes": 8799,
+    "sha256": "f7798f16b1aa02b0487ba602a088a68fb6bbaafd5c00c7c82f501dc317267602",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/url/training_metadata.json",
+    "bytes": 9613,
+    "sha256": "3a75dae3b9751d85d9374e76c649969ca0098f41bdeb08fdbb09dd7f7d4724e3",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/url/url_classifier.pkl",
+    "bytes": 2708,
+    "sha256": "21222115537bd899eab2b0a0ac8f98a0bb47ba2e1fdcc576dfdd687dc588afbc",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_2/url/url_feature_names.pkl",
+    "bytes": 397,
+    "sha256": "dde3b8e682dc87946a7eb0d87a836ddd34d316c00a8d0b9cad5779f10708efdb",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_26_strict_20261225_155515/char_vectorizer.pkl",
+    "bytes": 907084,
+    "sha256": "b52b94e67601f3784fc745f04584cd28dc2dd2e1b2a42f831ee7c0798343f726",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_26_strict_20261225_155515/label_map.pkl",
+    "bytes": 56,
+    "sha256": "bfbc9db17e5252b315650ee13e2a124a60d0700c3f9e6dac8f301cf3bb05feca",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_26_strict_20261225_155515/text_classifier.pkl",
+    "bytes": 800903,
+    "sha256": "e9a9a54e983dd79d68affaf75d5b3c58aaefe2ed9d5d5c42d78f440993e747d2",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_26_strict_20261225_155515/training_metadata.json",
+    "bytes": 3000,
+    "sha256": "73e61b314a353f30de21b8bbe23f23ad8bbfed41c2bf5f8dd31087ab8d0a5939",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_26_strict_20261225_155515/word_vectorizer.pkl",
+    "bytes": 687378,
+    "sha256": "b18758cf2d714d824ea1541de66dbf4f51835038272153d81203256e3f3c048f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_28_specialists_20261225_161759/safe_scam_specialist.pkl",
+    "bytes": 401301,
+    "sha256": "42f31d425ef6666410811447cdbcc5ade60f1f9e3d53afda9be7fb236d3fdc7b",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_28_specialists_20261225_161759/spam_phishing_specialist.pkl",
+    "bytes": 401301,
+    "sha256": "112ea6c76fe23ca2d8b09d8b21facc437257ba95b7f11bae4b99502cb1df883b",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_28_specialists_20261225_161759/training_metadata.json",
+    "bytes": 2015,
+    "sha256": "74134ffac835a9b842111cc977434c6e23ec9fbb0e76b0d1fe9dc5c8e4437670",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/label_map.pkl",
+    "bytes": 56,
+    "sha256": "f5eeaffbeef5dee575deab47d364bd1e8f39acabdad51d4c4e9a9a8d5efe3a22",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/text_classifier.pkl",
+    "bytes": 160919,
+    "sha256": "a866c877b63424f6a3c1ecab1d7760319c6817a1f4adaa9ffab67db3e383030d",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/text_vectorizer.pkl",
+    "bytes": 186565,
+    "sha256": "0ef712ebd9d669feab1b6ec9ad1a43137c93237fa29d6f846227df6d9385887f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/training_metadata.json",
+    "bytes": 4311,
+    "sha256": "29a27c090507f13a528f80ac8179fc04fe74b3c7e3aea7340b72bde4e1426f35",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/url/domain_lookup.pkl",
+    "bytes": 5711650,
+    "sha256": "aea5f413fed72530a50f4c448041f5b9ee955eef16ce043d18424d73c10f8e5e",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "4ab5fe0880ca3a2bb633e90058c66b5ec6678e4f47bccdf1027da87210aec25f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/url/training_metadata.json",
+    "bytes": 9744,
+    "sha256": "0587c63deb0776831f86108b5350ca6ff6296a4b5b2896a99b10ca841b9a3fd4",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/url/url_classifier.pkl",
+    "bytes": 2193,
+    "sha256": "8a5f8d8efea37ea22325987eeb9ce6ca8dd51f7d0c4dc2e1ca82c53bf09ff6b2",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_3/url/url_feature_names.pkl",
+    "bytes": 492,
+    "sha256": "922e83d934cf4db56c5f6f9f8e363025e81d0ed1f487d5b5f7a78f53c8802eb7",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_35_refined_spam_20261225_171822/char_vectorizer.pkl",
+    "bytes": 907084,
+    "sha256": "b52b94e67601f3784fc745f04584cd28dc2dd2e1b2a42f831ee7c0798343f726",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_35_refined_spam_20261225_171822/label_map.pkl",
+    "bytes": 56,
+    "sha256": "bfbc9db17e5252b315650ee13e2a124a60d0700c3f9e6dac8f301cf3bb05feca",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_35_refined_spam_20261225_171822/text_classifier.pkl",
+    "bytes": 800903,
+    "sha256": "0ac21badaed6eccc6da2407e3c1f425c5cf31ab1e27bcbe81459c833c9ec7e0a",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_35_refined_spam_20261225_171822/training_metadata.json",
+    "bytes": 3355,
+    "sha256": "2083b483aed4c5248e743214434aee4bb34fbf990b7a57c8d846d252fbf10c79",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_35_refined_spam_20261225_171822/word_vectorizer.pkl",
+    "bytes": 687378,
+    "sha256": "b18758cf2d714d824ea1541de66dbf4f51835038272153d81203256e3f3c048f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_4/url/domain_lookup.pkl",
+    "bytes": 5711650,
+    "sha256": "a7bc36b843a3fd51e7c45d41e33e7779efdb0ed2ac79060988f30c9935929602",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_4/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_4/url/training_metadata.json",
+    "bytes": 9821,
+    "sha256": "92ea5f2928e71d01ca868335d53f8e9d070c005e8205ee89da49769f4981fc48",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_4/url/url_classifier.pkl",
+    "bytes": 1785507,
+    "sha256": "38dc7fbce4ae182073675025084442a17102fac3bb7081fb3b5dda8829c4e60f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_4/url/url_feature_names.pkl",
+    "bytes": 492,
+    "sha256": "d7084a8d26f16cf83127077b188a1de87a10d85f249132faf87346aa733375a4",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_5/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_5/url/training_metadata.json",
+    "bytes": 9037,
+    "sha256": "5012fe6a676411bbb2c44da9517e6a866848422b67c62227530babde33f7104d",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_5/url/url_classifier.pkl",
+    "bytes": 2082153,
+    "sha256": "183bf1c483ff302a1942492645ba7d0f4fde44a53d15311d0d5b017574794624",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_5/url/url_feature_names.pkl",
+    "bytes": 397,
+    "sha256": "dde3b8e682dc87946a7eb0d87a836ddd34d316c00a8d0b9cad5779f10708efdb",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_6/url/char_vectorizer.pkl",
+    "bytes": 13137,
+    "sha256": "477eb6816efe69eb6484942af8fb69ef3d6cc780b4ed2cd21d48bfab49ebe5c6",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_6/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_6/url/training_metadata.json",
+    "bytes": 22804,
+    "sha256": "c99af7360ca7b0da43ca34db6850e494fc7914a1089a441d245cb70c5b132269",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_6/url/url_classifier.pkl",
+    "bytes": 1961616,
+    "sha256": "fbaba074659ccc8c2b756a8f99dabae9fb0c064def78443d3478209db1d7d8e3",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_6/url/url_feature_names.pkl",
+    "bytes": 9011,
+    "sha256": "83e35bcf3a7f1ac384f7033e94dcb303f442f6c5ee26023b1d3810318fa629b4",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_7/url/char_vectorizer.pkl",
+    "bytes": 58778,
+    "sha256": "446b0d1990ab6200b1579c307d0ca127d566760083a2b17de3d679f433378d2d",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_7/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_7/url/training_metadata.json",
+    "bytes": 2210,
+    "sha256": "10522b18b4b51af869b92c08aea41c7c642b392de5cb108c3f2ba49afa9faee2",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_7/url/url_classifier.pkl",
+    "bytes": 1819675,
+    "sha256": "54e68d4e2c12a47472b1e27629db783246fa319cb5365ea402af4440841ae2d1",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_7/url/url_feature_names.pkl",
+    "bytes": 34305,
+    "sha256": "175eb6a45a21d1b8db289eeefe12967535f13c6455612b9a17f197d3174530bf",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_8/url/char_vectorizer.pkl",
+    "bytes": 88123,
+    "sha256": "c938b978e4a892af7311b7ab21db4a13768a37bef9eea103855fd34110197bb5",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_8/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_8/url/training_metadata.json",
+    "bytes": 790,
+    "sha256": "ed324e8898761113979d05acf05c5a7bcff2eb4b3639adda70fb37c83390e821",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_8/url/url_classifier.pkl",
+    "bytes": 505203,
+    "sha256": "1232b19a1395b4f3ef96b86545fc9f021dafccf9dc0d78c1b50786dc2de7b314",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_8/url/url_feature_names.pkl",
+    "bytes": 51813,
+    "sha256": "8bbb693f3f16d469637059fffe16f2ae023cd18a1dd040a4c3469b5e7d509334",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_9/url/char_vectorizer.pkl",
+    "bytes": 88123,
+    "sha256": "c938b978e4a892af7311b7ab21db4a13768a37bef9eea103855fd34110197bb5",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_9/url/label_map.pkl",
+    "bytes": 38,
+    "sha256": "f0defdaabe6ce236e2eaf0d254d75f2c298676af6c63f15464c58250cc14a9c0",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_9/url/training_metadata.json",
+    "bytes": 1159,
+    "sha256": "ad42ef074d2b20c5504ca49a5ad8ef0548cf6ada848205ee65d81e350e2fe574",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_9/url/url_classifier.pkl",
+    "bytes": 507923,
+    "sha256": "2adcc95dfe068fd545f4436fd6973f5e2cd1776764429be6c387cdac75728455",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_9/url/url_feature_names.pkl",
+    "bytes": 51990,
+    "sha256": "6f6487d9fe6ca47e9f28ffd5e7c488e98bed27b580690c37b609ccfda6137a39",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v1/pipeline_config.json",
+    "bytes": 1464,
+    "sha256": "c5dffa1c3e2b5539c4da82cd9f13547157c0be790410fcd324968493615b6f7c",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/char_vectorizer.pkl",
+    "bytes": 301502,
+    "sha256": "188a7d060693304011b24fc9f7b757f594049ce20147a7e10996b012835b723d",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/complement_nb.pkl",
+    "bytes": 2578417,
+    "sha256": "04617872e76ef4a006825a7c1ae9f4b7e2bca19d4b610eafb1ea9c66e3d8c812",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/label_map.pkl",
+    "bytes": 58,
+    "sha256": "d5499025c6f4060063b8d19c5ef7e3f7b775a0943b22c0fede2c18e81e4d495c",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/lr_balanced.pkl",
+    "bytes": 745962,
+    "sha256": "68a07aec1fac3e29099fe7dcd0e1d707e53527b2900b5eccd6999e8287b1da03",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/lr_filtered.pkl",
+    "bytes": 740475,
+    "sha256": "5d6d00e8c4cff3ad76e59bd1ad6782534f3d8b2c35f6db1a27b1a0c1a65c4a5b",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/lr_weighted.pkl",
+    "bytes": 742242,
+    "sha256": "03586918d6908c051019e7f3df14076bf9f12886dd70b999cc9a340cf8f496a8",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/pipeline_config.json",
+    "bytes": 1464,
+    "sha256": "270180927fb13a7bfab07426e96fd6ff85a4e9b21ea012a1a2ea5efcd1195710",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/svc_calibrated.pkl",
+    "bytes": 1524475,
+    "sha256": "343753239c7aee6de30fb9cdf1de8b165cf948562e2db7bdff91d15a96d917d5",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_automated_v2/word_vectorizer.pkl",
+    "bytes": 231569,
+    "sha256": "8a1fbb63eb2201978db92ed45dad71b2ebc46d0c82aaf053232b1fa33ded499b",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_repair_v3_20261225_202745/char_vectorizer.pkl",
+    "bytes": 907084,
+    "sha256": "b52b94e67601f3784fc745f04584cd28dc2dd2e1b2a42f831ee7c0798343f726",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_repair_v3_20261225_202745/label_map.pkl",
+    "bytes": 56,
+    "sha256": "bfbc9db17e5252b315650ee13e2a124a60d0700c3f9e6dac8f301cf3bb05feca",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_repair_v3_20261225_202745/lbfgs_controlled.pkl",
+    "bytes": 740304,
+    "sha256": "d4f61c8ed6922519d44a64974c131e56ba678cabaf4edfbf616eb3d67ce4c734",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_repair_v3_20261225_202745/lbfgs_spam_focus.pkl",
+    "bytes": 740192,
+    "sha256": "25229610d2359f8fdc67e519d83620bb7cb495e611f6bba284c94cfff47d7faa",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/phase7_final_repair_v3_20261225_202745/word_vectorizer.pkl",
+    "bytes": 687378,
+    "sha256": "b18758cf2d714d824ea1541de66dbf4f51835038272153d81203256e3f3c048f",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/candidates/text_transformer_20261225_210810/transformer_classifier.pkl",
+    "bytes": 13208,
+    "sha256": "2a33bf18becef75ba108ae82fd4e5d773a1da1b432e169fd8160747c36f7af1d",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/ocr_cache/craft_mlt_25k.pth",
+    "bytes": 83152330,
+    "sha256": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  },
+  {
+    "path": "models/ocr_cache/devanagari.pth",
+    "bytes": 215406870,
+    "sha256": "1a8d0abb2032c0ec9d06639bc078b7686c10cf3b8193fe42a6382bc6846ae4a3",
+    "included": false,
+    "reason": "inventory only; full model preserved in USB backup"
+  }
+]

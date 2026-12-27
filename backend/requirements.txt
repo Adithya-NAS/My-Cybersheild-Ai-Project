@@ -1,0 +1,44 @@
+# Core Framework
+fastapi==0.141.1
+uvicorn[standard]==0.52.1
+
+# Database
+sqlalchemy==2.1.9
+alembic==1.13.1
+
+# Validation & Settings
+pydantic==2.13.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.2
+
+# ML Libraries
+scikit-learn==1.9.0
+xgboost==3.4.1
+joblib==1.5.3
+pandas==3.0.5
+numpy==2.5.4
+shap==0.46.0
+
+# Security & Rate Limiting
+slowapi==0.1.10
+python-multipart==0.0.32
+
+# Image Processing
+pillow==12.3.0
+pyzbar==0.1.9
+opencv-python-headless==5.1.0.95
+
+# OCR
+easyocr==1.7.2
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+
+# HTTP Client
+httpx==0.28.1
+
+# Logging & Utilities
+structlog==26.1.0
+
+# Testing
+pytest==9.2.0
+pytest-asyncio==1.5.0
